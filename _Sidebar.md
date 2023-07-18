@@ -2,5 +2,5 @@
 - ### [Getting Started](https://github.com/Skiftstar/GuiAPI-Redone/wiki/Getting-Started)
 - ### [Simple Chest Window](https://github.com/Skiftstar/GuiAPI-Redone/wiki/Simple-Chest-Window)
 - ### [Simple Multi Window](https://github.com/Skiftstar/GuiAPI-Redone/wiki/Standard-MultiWindow)
-- ### [TextWindow for Text Inputs](https://github.com/Skiftstar/GuiAPI-Redone/wiki/A-full-TradeWindow)
+- ### [TextWindow for Text Inputs](https://github.com/Skiftstar/GuiAPI-Redone/wiki/Simple-TextWindow)
 - ### [A full Trade Window](https://github.com/Skiftstar/GuiAPI-Redone/wiki/A-full-TradeWindow)
