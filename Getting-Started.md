@@ -24,4 +24,4 @@ gui.open(window);
 
 The API will automatically handle the Inventory Listeners and unregister them once no more windows are open (unless otherwise stated in the documentation! Some changeable options for the windows disable the automatic unregistering since you wouldn't want the API to unregister your listener when you're still using the windows)
 
-For Examples of some windows, check the sidebar
+For Examples of some windows, check the sidebar and don't forget the [JavaDoc](https://skiftstar.github.io/GuiAPI-Redone/)
