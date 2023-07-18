@@ -32,6 +32,23 @@ public class MyMultiWindow extends MultiWindow {
 }
 ```
 
+How about we add an item to our first SimpleWindow that lets us add more Windows as we please?
+```
+    private void addWindows() {
+        SimpleWindow window = new SimpleWindow(getGui(), 6, "title");
+        addWindow(window);
+
+        //Item to add a Page
+        GuiItem addPageItem = new GuiItem(Material.DIAMOND, "New Page", 1)
+            .withListener(e -> {
+                SimpleWindow newWindow = new SimpleWindow(getGui(), 6, "title");
+                addWindow(newWindow);
+            });
+
+        window.addItem(addPageItem);
+    }
+```
+
 Let's also customize the PaginationBar a bit
 ```
 getPaginationBar().setToolbarItems(Material.WHITE_STAINED_GLASS_PANE, Material.OAK_SIGN);
