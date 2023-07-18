@@ -47,3 +47,18 @@ nameChanger.withListener(e -> {
 
 addItem(nameChanger);
 ```
+
+Let's also change our window so that we print out something when the player closes the window
+```
+    public SimpleWindow(GUI gui, int rows, String title) {
+        super(gui, rows, title);
+
+        addItems();
+        setOnClose(e -> {
+
+            getGui().getHolder().sendMessage(Component.text("Goodbye!"));
+
+            gui.unregisterListener(); //Has to be called manually, since setOnClose disables the automatic unregistering
+        });
+    }
+```
