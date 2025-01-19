@@ -14,7 +14,7 @@ public class SimpleTradeWindow extends TradeWindowHolder {
 and honestly, this is basically all you have to do for that one, feel free to open it like any other window
 ```
 SimpleTradeWindow window = new SimpleTradeWindow(gui, partner, "title");
-gui.open(window);
+gui.openWindow(window);
 ```
 
 Of course there's some customization options here as well, feel free to experiment around!
