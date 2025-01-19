@@ -57,5 +57,5 @@ getPaginationBar().setToolbarItems(Material.WHITE_STAINED_GLASS_PANE, Material.O
 Just open it like any other Window
 ```
 MyMultiWindow window = new MyMultiWindow(gui, player);
-gui.open(window);
+gui.openWindow(window);
 ```
