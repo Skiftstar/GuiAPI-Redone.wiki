@@ -41,5 +41,5 @@ and let's add a function that will be called once we press the 'submit' button
 You can once again just open the Window like any other
 ```
 SimpleTextWindow window = new SimpleTextWindow(gui);
-gui.open(window);
+gui.openWindow(window);
 ```
