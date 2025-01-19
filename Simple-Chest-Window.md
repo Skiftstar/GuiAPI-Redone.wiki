@@ -13,7 +13,7 @@ Simply said, this all you'd need to do, you would now be able to open the Window
 ```
 GUI gui = new GUI(player, plugin);
 SimpleWindow window = new SimpleWindow(gui, 6, "title");
-gui.open(window);
+gui.openWindow(window);
 ```
 
 Let's add some stuff to our Window tho !
