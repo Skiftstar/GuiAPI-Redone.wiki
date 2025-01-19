@@ -19,7 +19,7 @@ public class SimpleWindow extends ChestWindow {
 Which you can then create a new instance of and open via the gui object
 ```
 SimpleWindow window = new SimpleWindow(gui, 6, "title");
-gui.open(window);
+gui.openWindow(window);
 ```
 
 The API will automatically handle the Inventory Listeners and unregister them once no more windows are open (unless otherwise stated in the documentation! Some changeable options for the windows disable the automatic unregistering since you wouldn't want the API to unregister your listener when you're still using the windows)
